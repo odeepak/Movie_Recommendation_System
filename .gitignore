@@ -1,0 +1,76 @@
+# -------------------------
+# Python Cache / Bytecode
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.whl
+*$py.class
+
+# -------------------------
+# Virtual Environment
+# -------------------------
+venv/
+.venv/
+ENV/
+env/
+env.bak/
+python_env/
+
+# -------------------------
+# PyCharm Files
+# -------------------------
+.idea/
+*.iml
+
+# -------------------------
+# Logs & Outputs
+# -------------------------
+*.log
+logs/
+*.out
+*.err
+
+# -------------------------
+# Streamlit Cache
+# -------------------------
+.streamlit/
+**/.streamlit/
+
+# -------------------------
+# Jupyter Notebook
+# -------------------------
+.ipynb_checkpoints/
+
+# -------------------------
+# OS / System Files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Sensitive Keys / Credentials
+# -------------------------
+*.env
+.env
+apikey.txt
+tmdb_key.txt
+
+# -------------------------
+# Data files (Optional)
+# Uncomment if large datasets shouldn't be committed
+# -------------------------
+# data/
+# datasets/
+# *.csv
+# *.json
+
+# -------------------------
+# Build / Distribution
+# -------------------------
+build/
+dist/
